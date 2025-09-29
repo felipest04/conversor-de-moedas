@@ -27,7 +27,7 @@ export default function ConverterPage() {
         <ResultBox amount={state.amount} from={state.from} to={state.to} result={result} />
 
         {result && Number(result) > 1000 && (
-          <p className="rich-message">Tá rico demais! 🤑💸</p>
+          <p className="rich-message">Tá com a bagaça hein! 🤑💸</p>
         )}
       </div>
     </div>
